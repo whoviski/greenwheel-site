@@ -1539,3 +1539,66 @@ a {
     box-shadow: none;
   }
 }
+
+/* Official FASIE support logo */
+.support-block {
+  display: grid;
+  gap: 0.85rem;
+  max-width: 42rem;
+  margin-top: 0.4rem;
+}
+.support-kicker {
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  color: var(--amber);
+  margin: 0;
+}
+.fasie-logo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  text-decoration: none;
+  color: inherit;
+  width: fit-content;
+  max-width: 100%;
+}
+.fasie-logo {
+  display: block;
+  width: min(100%, 240px);
+  height: auto;
+  border-radius: 12px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.fasie-logo-link:hover .fasie-logo,
+.fasie-logo-link:focus-visible .fasie-logo {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(214, 255, 74, 0.2);
+}
+.footer-fasie {
+  flex: 1 1 220px;
+}
+.footer-fasie span {
+  font-size: 0.92rem;
+  color: rgba(244, 240, 228, 0.88);
+  max-width: 16rem;
+}
+@media (max-width: 600px) {
+  .footer-fasie {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .fasie-logo {
+    width: min(100%, 200px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fasie-logo,
+  .fasie-logo-link:hover .fasie-logo,
+  .fasie-logo-link:focus-visible .fasie-logo {
+    transition: none;
+    transform: none;
+    box-shadow: none;
+  }
+}
